@@ -1,7 +1,6 @@
 package io.gitee.nn.jfxdemo;
 
 import de.saxsys.mvvmfx.FxmlView;
-import io.gitee.n__n.openjfx.spring.support.annotation.UIFxmlController;
 import io.gitee.n__n.openjfx.spring.support.annotation.UIFxmlView;
 import javafx.fxml.FXML;
 import javafx.scene.control.Label;
