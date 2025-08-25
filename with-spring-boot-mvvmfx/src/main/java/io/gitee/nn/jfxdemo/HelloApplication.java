@@ -1,0 +1,59 @@
+package io.gitee.nn.jfxdemo;
+
+import de.saxsys.mvvmfx.FluentViewLoader;
+import de.saxsys.mvvmfx.ViewTuple;
+import io.gitee.n__n.openjfx.spring.support.MvvmSpringBootJfxApplication;
+import javafx.scene.Scene;
+import javafx.scene.layout.StackPane;
+import javafx.scene.text.Text;
+import javafx.stage.Stage;
+import lombok.extern.slf4j.Slf4j;
+import org.jetbrains.annotations.NotNull;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.ConfigurableApplicationContext;
+
+/**
+ *
+ * <br>
+ * Create by IDEA.
+ *
+ * @author 李会祥
+ * @since 2025/8/25
+ */
+@Slf4j
+@SpringBootApplication
+public class HelloApplication extends MvvmSpringBootJfxApplication {
+    @Override
+    public void initMvvmfx(@NotNull ConfigurableApplicationContext context) {
+        super.initMvvmfx(context);
+        // 在Spring 上下文已经初始化完成
+        // 即将关闭SplashScreen
+        // onStart方法运行前调用
+        // 在这里进行初始化操作
+    }
+
+    @Override
+    public void startMvvmfx(Stage stage, @NotNull ConfigurableApplicationContext context) {
+        ViewTuple<HelloView, HelloViewModel> viewTuple = FluentViewLoader.fxmlView(HelloView.class).load();
+        Scene scene = new Scene(viewTuple.getView(), 800, 600);
+        stage.setScene(scene);
+        stage.setTitle("Hello MvvmFx Spring Boot Support Demo");
+        stage.show();
+    }
+
+    @Override
+    public void errorAction(@NotNull Throwable throwable) {
+        // 默认的super实现是一个对话框,你可以在这里自定义错误处理逻辑
+        // 在这里处理错误,例如显示一个错误对话框
+        // 不要忘记调用Platform.exit()以确保应用程序正确退出
+        super.errorAction(throwable);
+        log.error("onStart error", throwable);
+    }
+
+    @Override
+    public @NotNull Scene splashScene() {
+        // 默认的启动画面是一个显示当前类路径的简单文本,和一个进度条
+        // 你可以在这里自定义启动画面
+        return new Scene(new StackPane(new Text("Loading...")), 300, 200);
+    }
+}
