@@ -1,0 +1,1 @@
+rootProject.name = "openjfx-spring-boot-support-demo"
