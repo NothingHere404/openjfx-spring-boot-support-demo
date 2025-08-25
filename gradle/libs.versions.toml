@@ -1,0 +1,14 @@
+[versions]
+springDepMgr = "1.1.7"
+javamodularity = "1.8.15"
+javafxplugin = "0.1.0"
+javafx = "24.0.1"
+beryxJlink = "3.1.1"
+
+[libraries]
+
+[plugins]
+spring-dep-mgr = { id = "io.spring.dependency-management", version.ref = "springDepMgr" }
+javamodularity = { id = "org.javamodularity.moduleplugin", version.ref = "javamodularity" }
+openjfx = { id = "org.openjfx.javafxplugin", version.ref = "javafxplugin" }
+beryx-jlink = { id = "org.beryx.jlink", version.ref = "beryxJlink" }

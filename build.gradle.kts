@@ -1,6 +1,20 @@
-group = "io.gitee.n__n"
-version = "1.0-SNAPSHOT"
+buildscript {
+    repositories {
+        gradlePluginPortal()
+    }
+    dependencies {
+        classpath("com.guardsquare:proguard-gradle:7.7.0")
+    }
+}
 
-repositories {
-    mavenCentral()
+allprojects {
+    group = "io.gitee.n__n"
+    version = "1.0.0"
+
+    repositories {
+        maven(url = "https://maven.aliyun.com/repository/public")
+        maven(url = "https://jitpack.io")
+        mavenCentral()
+        mavenLocal()
+    }
 }
