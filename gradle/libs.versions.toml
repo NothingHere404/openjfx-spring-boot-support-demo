@@ -2,10 +2,36 @@
 springDepMgr = "1.1.7"
 javamodularity = "1.8.15"
 javafxplugin = "0.1.0"
-javafx = "24.0.1"
-beryxJlink = "3.1.1"
+javafx = "25"
+beryxJlink = "3.1.3"
+kotlin = "2.2.21"
+javafxSpringBoot = "4.0.0"
+spring = "7.0.1"
+springBoot = "4.0.0"
+lombok = "1.18.38"
+blockhound = "1.0.10.RELEASE"
+contextPropagation = "1.1.2"
+logback = "1.5.21"
+jbAnnotations = "26.0.2"
+mvvmfx = "1.8.0"
+guava = "33.4.8-jre"
 
 [libraries]
+org-jetbrains-kotlin-stdlib-jdk8 = { module = "org.jetbrains.kotlin:kotlin-stdlib-jdk8", version.ref = "kotlin" }
+com-gitee-nn-openjfx-spring-boot-support = { module = "com.gitee.n__n:openjfx-spring-boot-support", version.ref = "javafxSpringBoot" }
+org-springframework-spring-context = { module = "org.springframework:spring-context", version.ref = "spring" }
+org-projectlombok-lombok = { module = "org.projectlombok:lombok", version.ref = "lombok" }
+
+io-projectreactor-tools-blockhound = { module = "io.projectreactor.tools:blockhound", version.ref = "blockhound" }
+io-micrometer-context-propagation = { module = "io.micrometer:context-propagation", version.ref = "contextPropagation" }
+ch-qos-logback-logback-classic = { module = "ch.qos.logback:logback-classic", version.ref = "logback" }
+org-jetbrains-annotations = { module = "org.jetbrains:annotations", version.ref = "jbAnnotations" }
+de-saxsys-mvvmfx = { module = "de.saxsys:mvvmfx", version.ref = "mvvmfx" }
+com-google-guava-guava = { module = "com.google.guava:guava", version.ref = "guava" }
+
+org-springframework-boot-spring-boot-dependencies = { module = "org.springframework.boot:spring-boot-dependencies", version.ref = "springBoot" }
+org-springframework-boot-spring-boot-starter = { module = "org.springframework.boot:spring-boot-starter", version.ref = "springBoot" }
+
 
 [plugins]
 spring-dep-mgr = { id = "io.spring.dependency-management", version.ref = "springDepMgr" }

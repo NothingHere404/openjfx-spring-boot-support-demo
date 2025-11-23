@@ -49,7 +49,7 @@ public class HelloApplication extends SpringBootJfxApplication {
     }
 
     @Override
-    public void errorAction(Throwable throwable) {
+    public void errorAction(@NotNull Throwable throwable) {
         // 默认的super实现是一个对话框,你可以在这里自定义错误处理逻辑
         // 在这里处理错误,例如显示一个错误对话框
         // 不要忘记调用Platform.exit()以确保应用程序正确退出
@@ -58,7 +58,7 @@ public class HelloApplication extends SpringBootJfxApplication {
     }
 
     @Override
-    public Scene splashScene() {
+    public @NotNull Scene splashScene() {
         // 默认的启动画面是一个显示当前类路径的简单文本,和一个进度条
         // 你可以在这里自定义启动画面
         return new Scene(new StackPane(new Text("Loading...")), 300, 200);

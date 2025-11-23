@@ -19,6 +19,7 @@ module io.gitee.nn.jfxdemo {
     requires spring.boot.autoconfigure;
     requires io.gitee.nn.openjfx.spring.support;
     requires de.saxsys.mvvmfx;
+    requires org.apache.commons.logging;
 
 
     opens io.gitee.nn.jfxdemo to de.saxsys.mvvmfx, javafx.fxml, spring.core, spring.beans;

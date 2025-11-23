@@ -21,26 +21,26 @@ javafx {
 
 dependencyManagement {
     imports {
-        mavenBom("org.springframework.boot:spring-boot-dependencies:3.4.4")
+        mavenBom(libs.org.springframework.boot.spring.boot.dependencies.get().toString())
     }
 }
 
 dependencies {
-    implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk8")
+    implementation(libs.org.jetbrains.kotlin.stdlib.jdk8)
 
-    implementation("com.gitee.n__n:openjfx-spring-boot-support:1.0.5")
+    implementation(libs.com.gitee.nn.openjfx.spring.boot.support)
 
-    implementation("org.springframework.boot:spring-boot-starter")
+    implementation(libs.org.springframework.boot.spring.boot.starter)
 
-    implementation("io.projectreactor.tools:blockhound:1.0.10.RELEASE")
-    implementation("io.micrometer:context-propagation:1.1.2")
-    implementation("com.google.guava:guava:33.4.8-jre")
+    implementation(libs.io.projectreactor.tools.blockhound)
+    implementation(libs.io.micrometer.context.propagation)
+    implementation(libs.ch.qos.logback.logback.classic)
+    implementation(libs.org.jetbrains.annotations)
 
-    implementation("ch.qos.logback:logback-classic:1.5.16")
-    implementation("org.jetbrains:annotations:26.0.2")
+    implementation(libs.com.google.guava.guava)
 
-    compileOnly("org.projectlombok:lombok:1.18.38")
-    annotationProcessor("org.projectlombok:lombok:1.18.38")
+    compileOnly(libs.org.projectlombok.lombok)
+    annotationProcessor(libs.org.projectlombok.lombok)
 }
 
 jlink {

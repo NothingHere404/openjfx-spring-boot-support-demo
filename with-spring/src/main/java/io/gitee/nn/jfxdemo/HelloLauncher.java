@@ -11,7 +11,7 @@ import javafx.application.Application;
  * @since 2025/8/25
  */
 public class HelloLauncher {
-    public static void main(String[] args) {
+    static void main(String[] args) {
         Application.launch(HelloApplication.class, args);
     }
 }

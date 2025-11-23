@@ -17,6 +17,7 @@ module io.gitee.nn.jfxdemo {
 
     requires spring.context;
     requires io.gitee.nn.openjfx.spring.support;
+    requires org.apache.commons.logging;
 
     opens io.gitee.nn.jfxdemo to javafx.fxml, spring.core, spring.beans;
     exports io.gitee.nn.jfxdemo;

@@ -19,22 +19,21 @@ javafx {
 }
 
 dependencies {
-    implementation("de.saxsys:mvvmfx:1.8.0")
+    implementation(libs.de.saxsys.mvvmfx)
 
-    implementation("org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.9.25")
+    implementation(libs.org.jetbrains.kotlin.stdlib.jdk8)
 
-    implementation("com.gitee.n__n:openjfx-spring-boot-support:1.0.5")
+    implementation(libs.com.gitee.nn.openjfx.spring.boot.support)
 
-    implementation("org.springframework:spring-context:6.2.5")
+    implementation(libs.org.springframework.spring.context)
 
-    implementation("io.projectreactor.tools:blockhound:1.0.10.RELEASE")
-    implementation("io.micrometer:context-propagation:1.1.2")
+    implementation(libs.io.projectreactor.tools.blockhound)
+    implementation(libs.io.micrometer.context.propagation)
+    implementation(libs.ch.qos.logback.logback.classic)
+    implementation(libs.org.jetbrains.annotations)
 
-    implementation("ch.qos.logback:logback-classic:1.5.16")
-    implementation("org.jetbrains:annotations:26.0.2")
-
-    compileOnly("org.projectlombok:lombok:1.18.38")
-    annotationProcessor("org.projectlombok:lombok:1.18.38")
+    compileOnly(libs.org.projectlombok.lombok)
+    annotationProcessor(libs.org.projectlombok.lombok)
 }
 
 jlink {
